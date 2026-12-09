@@ -1,0 +1,6 @@
+{
+  "name": "Private Grievance Management System",
+  "description": "Secure, fair, and transparent student grievance submission, staff assignment, and real-time complaint tracking platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

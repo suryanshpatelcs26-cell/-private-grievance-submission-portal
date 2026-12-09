@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="shieldGrad" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="55%" stop-color="#102A56"/>
+      <stop offset="100%" stop-color="#0B1B3B"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="16" y1="12" x2="48" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2D27A"/>
+      <stop offset="50%" stop-color="#D6AD55"/>
+      <stop offset="100%" stop-color="#A67C2E"/>
+    </linearGradient>
+  </defs>
+  <path d="M32 4L10 12.5V29.5C10 44.2 19.4 55.6 32 60C44.6 55.6 54 44.2 54 29.5V12.5L32 4Z" fill="url(#shieldGrad)" stroke="url(#goldGrad)" stroke-width="2.5"/>
+  <circle cx="32" cy="31" r="14" fill="#17346E" stroke="#2563EB" stroke-opacity="0.6" stroke-width="1.2"/>
+  <path d="M32 19V44M24 44H40M20 25H44" stroke="url(#goldGrad)" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M20 25L15.5 34.5H24.5L20 25ZM44 25L39.5 34.5H48.5L44 25Z" stroke="url(#goldGrad)" stroke-width="1.6" stroke-linejoin="round" fill="#D6AD55" fill-opacity="0.22"/>
+  <circle cx="32" cy="19" r="2.2" fill="#F2D27A"/>
+</svg>
